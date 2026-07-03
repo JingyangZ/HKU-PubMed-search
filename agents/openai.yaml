@@ -1,0 +1,4 @@
+interface:
+  display_name: "HKU Library PubMed"
+  short_description: "Access HKU Library PubMed and run sample searches."
+  default_prompt: "Use $hku-library-pubmed to access HKU Library PubMed and search for biomedical papers."
